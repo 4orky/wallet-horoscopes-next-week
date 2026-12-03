@@ -63,4 +63,9 @@ seed-phrase card, so a third telling would read as an echo rather
 than a voice. The winner is the only draft that scores at the top on
 fit, laugh, and truth at once while staying inside eighteen words.
 Read it aloud, and the twist arrives exactly where the sentence
-turns, on the word "permission".
+turns, on the word "permission". The line also survives a harsher
+test: delete any single word from it, and either the horoscope
+breaks, the joke breaks, or the truth breaks. "Next week" sets the
+frame, "patience" sets the advice, "hears it as permission" sets the
+twist, and "until 3am" sets the hour the judge lives in. Nothing in
+the line is decoration, and nothing the line needs is missing.
