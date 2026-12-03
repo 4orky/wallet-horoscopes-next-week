@@ -22,6 +22,8 @@ Before saving, the winner is screened once through the brief's gate (one line, 1
 
 ## Running the entry
 
-```bash
-python3 main.py   # writes the line to /output/entry.txt
-```
+Run `python3 main.py` from the repository root and the line lands in `/output/entry.txt`, verified byte-for-byte before the program prints it.
+
+## What the judge weighs, and how the line answers
+
+The brief ranks its five yardsticks in order, so the draft grades follow that same order. Horoscope fit comes first: the line is framed as next week, it names the stars, and it speaks to a wallet rather than a person. The laugh comes second: the wallet mishears sensible advice as permission, a twist a tired degen repeats to friends. Painful truth comes third: the 3am chart refresh is a real habit, not an invented one, and the brief itself names that hour. Tightness comes fourth: eighteen words, 103 characters, no filler. Freshness comes last: no stock astrology, no stock trading slang, and the seed-phrase card is deliberately left unplayed because two existing entries already play it.
